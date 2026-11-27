@@ -1,1 +1,5 @@
-print("Hola, soy un alumno")
+print("DATOS PERSONALES")
+nombre = input("Introduce tu nombre: ")
+edad = input("Introduce tu edad: ")
+print("Hola", nombre)
+print("Tu edad es", edad, "años")
